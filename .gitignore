@@ -1,0 +1,15 @@
+# Output directory (user-generated scans)
+output/
+
+# Config files (user preferences)
+.trading-card-scanner.json
+**/trading-card-scanner.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files from scanning
+/tmp/card_*.jpg
+/tmp/card_*.png
+/tmp/card_*.webp
