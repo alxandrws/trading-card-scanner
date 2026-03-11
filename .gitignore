@@ -5,6 +5,9 @@ output/
 .trading-card-scanner.json
 **/trading-card-scanner.json
 
+# Local dev instructions (not for public repo)
+CLAUDE.md
+
 # OS files
 .DS_Store
 Thumbs.db
